@@ -1,0 +1,62 @@
+Log Simulator License (source-available)
+
+Copyright (c) 2026 M3tou (paulkdev-1), https://github.com/paulkdev-1
+All rights reserved.
+
+"The software" means Log Simulator: its source code, its program files and
+its documentation.
+
+1. What you may do
+
+   Anyone, whether a person or an organization, may, free of charge:
+
+   a. download the software from the place its owner publishes it;
+   b. run it, on as many of their own computers as they like, for lab,
+      testing, teaching and training purposes;
+   c. read the source code to understand how it works; and
+   d. build the program from the unchanged source code for their own use.
+
+2. What you may not do
+
+   Without written permission from the copyright owner, you may not:
+
+   a. change the software or make anything based on it;
+   b. give, publish, host or sell copies of the software, or of any part of
+      it, to anyone else;
+   c. remove or change this license, the copyright notice, or any notice
+      that marks the software's output as simulated; or
+   d. present the software's output as real logs, real alerts or evidence of
+      a real event, or use it to deceive, frighten or mislead anyone.
+
+   The logs the software makes are yours to use in your own lab, tests,
+   training and demonstrations, as long as they stay marked or described as
+   simulated.
+
+3. Reports and examples
+
+   You are welcome to report problems and to send suggestions and examples.
+   If you do, you allow the copyright owner to use what you send, in the
+   software and elsewhere, without payment or any other obligation to you.
+   Do not send real logs or anything confidential.
+
+4. Other companies' names
+
+   The software imitates the log layouts of products made by other
+   companies. It is not made by, connected to or approved by them. Their
+   names and trademarks belong to their owners. This license gives no rights
+   to them.
+
+5. End of permission
+
+   If you break these terms, your permission to use the software ends at
+   once and you must delete your copies.
+
+6. No warranty
+
+   The software is provided "as is", without warranty of any kind, express
+   or implied, including warranties of merchantability, fitness for a
+   particular purpose and non-infringement. To the extent the law allows,
+   the copyright owner is not liable for any claim, damage or other
+   liability arising from the software or its use.
+
+All rights not given above are kept by the copyright owner.
